@@ -8,7 +8,7 @@
 
 ### Security
 
-- Upgrade the locked LangChain packages, which replaces `orjson` with the patched fork `meteorjson` (CVE-2026-120506). No fixed `orjson` release exists. If your environment still has `orjson`, upgrade `langsmith` and `langgraph-sdk`.
+- Require `langsmith>=0.16.11`, which replaces `orjson` with the patched fork `meteorjson` (CVE-2026-120506). No fixed `orjson` release exists. If you also use LangGraph, upgrade `langgraph-sdk`, which older releases pair with `orjson`. Upgrading does not remove an `orjson` that is already installed: once nothing needs it, run `pip uninstall orjson`.
 
 ## 4.0.0
 
