@@ -1,5 +1,15 @@
 # Changelog
 
+## 4.1.0
+
+### Changed
+
+- Require Python 3.11 or later. Python 3.10 reached end of life in October 2026; Python 3.10 users can stay on 4.0.0.
+
+### Security
+
+- Require `langsmith>=0.16.11`, which replaces `orjson` with the patched fork `meteorjson` (CVE-2026-120506). No fixed `orjson` release exists. If you also use LangGraph, upgrade `langgraph-sdk`, which older releases pair with `orjson`. Upgrading does not remove an `orjson` that is already installed: once nothing needs it, run `pip uninstall orjson`.
+
 ## 4.0.0
 
 ### Breaking

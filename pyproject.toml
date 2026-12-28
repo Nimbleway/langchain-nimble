@@ -4,15 +4,17 @@ build-backend = "hatchling.build"
 
 [project]
 name = "langchain-nimble"
-version = "4.0.0"
+version = "4.1.0"
 description = "An integration package connecting Nimble and LangChain"
 license = { text = "MIT" }
 readme = "README.md"
 authors = []
 
-requires-python = ">=3.10.0,<4.0.0"
+requires-python = ">=3.11.0,<4.0.0"
 dependencies = [
     "langchain-core>=1.2.5,<2.0.0",
+    # Not imported directly: 0.16.11 is the first release that replaces orjson (CVE-2026-120506).
+    "langsmith>=0.16.11,<1.0.0",
     "nimble_python>=1.2.0,<2.0.0",
 ]
 
@@ -61,7 +63,7 @@ disallow_untyped_defs = true
 plugins = ["pydantic.mypy"]
 
 [tool.ruff]
-target-version = "py310"
+target-version = "py311"
 
 [tool.ruff.format]
 docstring-code-format = true

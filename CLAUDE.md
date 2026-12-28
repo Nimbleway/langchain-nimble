@@ -6,7 +6,7 @@ Project-specific context and patterns for working on langchain-nimble.
 
 ## Tech Stack
 
-- **Python:** 3.10+ (using modern union syntax: `str | None`)
+- **Python:** 3.11+ (using modern union syntax: `str | None`)
 - **HTTP Client:** nimble_python SDK (wraps httpx internally)
 - **Framework:** LangChain Core (retrievers, tools, documents)
 - **Validation:** Pydantic v2 models
@@ -136,7 +136,7 @@ uv run ruff format .
 - **DRY:** Extract common logic into utilities
 - **Early returns:** Exit functions early with guard clauses, avoid deep nesting
 - **Type hints:** All function parameters and return values must have type hints
-- **Python 3.10+ syntax:** Use `str | None` not `Optional[str]`
+- **Python 3.11+ syntax:** Use `str | None` not `Optional[str]`
 - **Line length:** 120 characters max
 - **Docstrings:** Google-style for all public APIs
 
